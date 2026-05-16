@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      target: development
+    volumes:
+      - .:/usr/src/app
+      - /usr/src/app/node_modules
+    ports:
+      - ${PORT:-3000}:${PORT:-3000}
+    command: npm run start:dev
+    env_file:
+      - .env
+    networks:
+      - consultancy-network
+
+networks:
+  consultancy-network:
+    driver: bridge
