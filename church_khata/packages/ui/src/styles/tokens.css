@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Church Khata UI/UX Design System Tokens */
+:root {
+  /* Primary Brand Color: Indigo-600 & Indigo-700 */
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  --color-primary-accent: #818CF8;
+
+  /* Neutral/Greyscale Tokens (Light Mode) */
+  --bg-canvas: #F9FAFB;
+  --bg-card: #FFFFFF;
+  --bg-muted: #F3F4F6;
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --border-strong: #E5E7EB;
+  --text-primary: #111827;
+  --text-muted: #6B7280;
+
+  /* Semantic Colors */
+  --color-success: #22C55E;
+  --color-success-bg: #DCFCE7;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+
+  /* Canonical shadcn CSS variables */
+  --background: #F9FAFB;
+  --foreground: #111827;
+  --card: #FFFFFF;
+  --card-foreground: #111827;
+  --popover: #FFFFFF;
+  --popover-foreground: #111827;
+  --primary: #4F46E5;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F3F4F6;
+  --secondary-foreground: #111827;
+  --muted: #F3F4F6;
+  --muted-foreground: #6B7280;
+  --accent: #EEF2FF;
+  --accent-foreground: #4F46E5;
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+  --border: #E5E7EB;
+  --input: #E5E7EB;
+  --ring: #4F46E5;
+  --radius: 0.5rem;
+
+  /* Legacy brand semantic aliases */
+  --brand-primary: #4F46E5;
+  --brand-primary-hover: #4338CA;
+  --brand-income: #047857;
+  --brand-income-bg: #DCFCE7;
+  --brand-expense: #DC2626;
+  --brand-expense-bg: #FEF2F2;
+  --brand-warning: #B45309;
+  --brand-warning-bg: #FFFBEB;
+}
+
+.dark {
+  /* Rich Slate Dark Tokens (Dark Mode) */
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  --color-primary-accent: #818CF8;
+
+  --bg-canvas: #080810;
+  --bg-card: #16162A;
+  --bg-muted: #262746;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: #2E3048;
+  --text-primary: #F0F0FA;
+  --text-muted: #A0A0C0;
+
+  /* Canonical shadcn CSS variables (Dark) */
+  --background: #080810;
+  --foreground: #F0F0FA;
+  --card: #16162A;
+  --card-foreground: #F0F0FA;
+  --popover: #16162A;
+  --popover-foreground: #F0F0FA;
+  --primary: #4F46E5;
+  --primary-foreground: #FFFFFF;
+  --secondary: #262746;
+  --secondary-foreground: #F0F0FA;
+  --muted: #262746;
+  --muted-foreground: #A0A0C0;
+  --accent: #262746;
+  --accent-foreground: #818CF8;
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+  --border: rgba(255, 255, 255, 0.08);
+  --input: rgba(255, 255, 255, 0.08);
+  --ring: #818CF8;
+
+  /* Brand semantic tokens (Dark) */
+  --brand-primary: #818CF8;
+  --brand-primary-hover: #6366F1;
+  --brand-income: #34D399;
+  --brand-income-bg: #064E3B;
+  --brand-expense: #FDA4AF;
+  --brand-expense-bg: #881337;
+  --brand-warning: #FBBF24;
+  --brand-warning-bg: #78350F;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* WCAG 2.2 AA Focus indicator */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}

@@ -1,0 +1,83 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795269931211,
+      "tag": "0000_married_princess_powerful",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795488365158,
+      "tag": "0001_ancient_tyrannus",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795490000000,
+      "tag": "0002_umbrella_visibility_and_separation",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795701600000,
+      "tag": "0003_branch_parent_branch_id",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795702200000,
+      "tag": "0004_branch_email_phone_unique",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795737600000,
+      "tag": "0005_branch_report_grants",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795770000000,
+      "tag": "0006_church_member_branch_scope",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1795773600000,
+      "tag": "0007_in_kind_donations",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1795777200000,
+      "tag": "0008_opening_balances",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1795780800000,
+      "tag": "0009_historical_giving",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1795784400000,
+      "tag": "0010_chart_of_accounts",
+      "breakpoints": true
+    }
+  ]
+}

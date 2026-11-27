@@ -1,0 +1,32 @@
+{
+  "name": "church-khata-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "test:e2e:umbrella": "bun test tests/e2e-umbrella",
+    "test:e2e:mock": "TEST_E2E_MODE=mock bun test tests/e2e-umbrella",
+    "test:e2e:live": "TEST_E2E_MODE=live bun test tests/e2e-umbrella",
+    "db:push": "bun --filter @church-khata/db db:push",
+    "db:generate": "bun --filter @church-khata/db db:generate",
+    "db:migrate": "bun --filter @church-khata/db db:migrate",
+    "db:seed": "bun --filter @church-khata/db db:seed",
+    "db:clean": "bun run packages/db/src/clean.ts",
+    "clean": "turbo run clean && rm -rf apps/*/.next apps/*/dist packages/*/dist node_modules .turbo",
+    "clean:cache": "rm -rf apps/*/.next apps/*/.turbo .turbo"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "better-auth": "^1.7.27",
+    "bun-types": "^1.4.5",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "bun@1.4.0"
+}

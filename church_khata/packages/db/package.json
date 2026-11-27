@@ -1,0 +1,29 @@
+{
+  "name": "@church-khata/db",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "lint": "tsc --noEmit",
+    "db:push": "drizzle-kit push",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "migrate": "bun run src/migrate.ts",
+    "db:seed": "bun run src/seed.ts",
+    "db:clean": "bun run src/clean.ts"
+  },
+  "dependencies": {
+    "@better-auth/drizzle-adapter": "^1.7.27",
+    "@types/pg": "^8.23.1",
+    "better-auth": "^1.7.27",
+    "drizzle-orm": "^0.45.4",
+    "pg": "^8.23.1",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^0.3.20"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.11",
+    "typescript": "^5.7.2"
+  }
+}

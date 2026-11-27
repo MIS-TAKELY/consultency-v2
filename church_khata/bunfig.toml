@@ -1,0 +1,9 @@
+[install]
+exact = false
+auto = "auto"
+save = true
+
+[test]
+root = "."
+coverage = false
+
